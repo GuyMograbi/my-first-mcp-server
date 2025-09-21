@@ -1,0 +1,32 @@
+{
+    "tools": [
+        {
+            "name": "getMoogiTags",
+            "description": "Extracts Moogi Tags from text.",
+            "inputSchema": {
+                "type": "object",
+                "properties": {
+                    "text": {
+                        "type": "string",
+                        "description": "Text to extract tags from"
+                    },
+                    "language": {
+                        "type": "string",
+                        "description": "Language of the text"
+                    },
+                    "context": {
+                        "type": "string",
+                        "description": "Context for tag extraction"
+                    },
+                    "number_of_tags": {
+                        "type": "number",
+                        "description": "Number of tags to extract"
+                    }
+                },
+                "required": [
+                    "text"
+                ]
+            }
+        }
+    ]
+}
